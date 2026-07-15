@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudo de Unidades e Dimensionamento CSS</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+  
+    <header>
+        <h1>Título Principal (Unidade px)</h1>
+        
+        
+        <div style="font-size: 24px;">
+            <h2>Subtítulo (Unidade em)</h2>
+        </div>
+
+        <p>Este é o primeiro parágrafo. O tamanho de sua fonte está definido em <strong>rem</strong>. 
+            Se você alterar o tamanho da fonte raiz (no seletor html do CSS), ele se ajustará proporcionalmente em toda a página.</p>
+
+        <p><strong>Dica Pedagógica:</strong> Este parágrafo de leitura possui a largura máxima limitada a 
+            <strong>60ch</strong>. A unidade "ch" representa a largura do caractere "0" da fonte utilizada. 
+            Ao limitar textos entre 60 e 75 caracteres por linha, melhoramos a legibilidade: evitamos que os olhos 
+            do usuário cansem percorrendo um texto excessivamente horizontalizado e facilitamos a localização do início
+             da próxima linha. O espaçamento entre linhas utiliza a unidade <strong>lh</strong>, tornando a altura da linha
+              adaptável à altura computada atual.</p>
+    </header>
+
+  
+    <main class="classe1">
+        <h2>Área de Container Principal (vh, %)</h2>
+
+
+        <article class="classe2">
+            Caixa Interna (vw para largura, em para padding interno)
+        </article>
+
+
+        <aside class="classe3">
+            Componente Fixo/Impressão (cm para largura, mm para borda)
+        </aside>
+
+       
+        <footer class="classe4">
+            Texto e Espaçamento Fluidos (vmin para fonte, vmax para padding)
+        </footer>
+
+        
+        <section class="classe5">
+            Largura calculada: calc(100% - 40px)
+        </section>
+
+        
+        <nav class="classe6">
+            Largura responsiva inteligente: min(90%, 800px)
+        </nav>
+    </main>
+
+</body>
+</html>
